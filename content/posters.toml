@@ -1,3 +1,79 @@
-type = "text"
+type = "posters"
 title = "Posters"
-source = "posters.md"
+description = "Conference posters and abstracts on spatial navigation, memory, and hippocampal–parietal interactions by Yicheng Zheng and colleagues."
+
+# Use the printed poster for the citation. Add separate abstract credits only when they differ.
+[[items]]
+slug = "cranecon2026"
+year = 2026
+event = "CRaNECon"
+conference = "CRaNECon"
+city = "Atlanta"
+file = "YichengZhengCRaNECon26"
+title = "Dynamic Interfacing Between Allocentric and Egocentric Frames via the Parietal-Hippocampal Network During Spatial Navigation"
+authors = ["Yicheng Zheng", "J. R. Hurtado", "H. H. Baysal", "S. C. Moseley", "A. A. Fenton", "A. A. Wilber"]
+webPdf = "cranecon2026.pdf"
+
+[[items]]
+slug = "sfn2025"
+year = 2025
+event = "SfN"
+conference = "Society for Neuroscience Annual Meeting"
+city = "San Diego"
+number = "PSTR193.21"
+file = "YichengZhengSfN2025"
+title = "Dynamic Interfacing Between Allocentric and Egocentric Frames via the Parietal-Hippocampal Network During Spatial Navigation"
+authors = ["Yicheng Zheng", "H. H. Baysal", "Shawn C. Moseley", "Aaron A. Wilber"]
+abstractTitle = "Dynamic Interfacing Between Allocentric and Egocentric Frames via the Parietal-Hippocampal Network During Spatial Navigation and Sleep"
+abstractAuthors = ["Yicheng Zheng", "Shawn C. Moseley", "Aaron A. Wilber"]
+funding = "This work was supported by grants from NIA K99/R00 AG049090, Florida (FL) Department of Health (DOH) 20A09, FL DOH 21K12, R56 MH133929, and R01 AG070094 to A.A.W."
+abstractFile = "sfn2025.md"
+
+[[items]]
+slug = "sfn2024"
+year = 2024
+event = "SfN"
+conference = "Society for Neuroscience Annual Meeting"
+city = "Chicago"
+number = "PSTR138.10"
+file = "YichengZhengSfN2024"
+title = "A Hippocampal-parietal Network for Reference Frame Coordination"
+authors = ["Yicheng Zheng", "Xinyu Zhou", "Shawn C. Moseley", "Sydney M. Ragsdale", "Leslie J. Alday", "Wei Wu", "Aaron A. Wilber"]
+articleDoi = "10.1523/JNEUROSCI.1782-24.2025"
+abstractTitle = "A Hippocampal-parietal Network for Rapid Map to Action Transformation"
+abstractAuthors = ["Yicheng Zheng", "Xinyu Zhou", "Shawn C. Moseley", "Benjamin J. Clark", "Wei Wu", "Aaron A. Wilber"]
+starred = [0, 1, 5]
+credit = "co-first authors"
+funding = "This research was supported by grants from NIA R00 AG049090, FL DOH 20A09 and R01 AG070094 to AAW, and the NIAAA R01 AA029700 to BJC."
+abstractFile = "sfn2024.md"
+
+[[items]]
+slug = "sfn2023"
+year = 2023
+event = "SfN"
+conference = "Society for Neuroscience Annual Meeting"
+city = "Washington DC"
+number = "171.16"
+file = "YichengZhengSfN2023"
+title = "A Hippocampal-parietal Network for Map to Action Transformation"
+authors = ["Yicheng Zheng", "Xinyu Zhou", "Shawn Moseley", "Benjamin J. Clark", "Wei Wu", "Aaron Wilber"]
+starred = [0, 1, 4, 5]
+credit = "co-last authors and co-first authors"
+funding = "This research was supported by grants from NIA R00 AG049090, FL DOH 20A09 and R01 AG070094 to AAW, and the NIAAA R01 AA029700 to BJC."
+abstractFile = "sfn2023.md"
+
+[[items]]
+slug = "sfn2022"
+year = 2022
+event = "SfN"
+conference = "Society for Neuroscience Annual Meeting"
+city = "San Diego"
+number = "658.05"
+file = "YichengZhengSfN2022"
+title = "A Hippocampal-parietal Network for Map to Action Transformation"
+authors = ["Yicheng Zheng", "Xinyu Zhou", "Christine Simmons", "Shawn Moseley", "Aimee Klaschus", "Ryan Thé", "Esther Joseph", "Benjamin J. Clark", "Wei Wu", "Aaron Wilber"]
+webPdf = "sfn2022.pdf"
+starred = [0, 1, 8, 9]
+credit = "co-last authors and co-first authors"
+funding = "This research was supported by grants from NIA R00 AG049090, FL DOH 20A09 and R01 AG070094 to AAW, and the NIAAA R01 AA029700 to BJC."
+abstractFile = "sfn2022.md"
