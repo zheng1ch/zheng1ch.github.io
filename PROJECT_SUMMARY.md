@@ -2,11 +2,16 @@
 
 > This is the authoritative project-level source of truth for Yicheng Zheng's personal academic website. It captures the product direction, architecture, design philosophy, current capabilities, roadmap, and deliberate exclusions. Update it in the same change whenever any of those areas change.
 
-Last reviewed: August 1, 2026
+Last reviewed: December 11, 2026
 
 ## Recent Changes
 
 Newest first. This is a short handoff log, not a replacement for Git history.
+
+### 2026-12-11
+
+- Added static pages for five conference posters and the four author-provided SfN abstracts. Poster title and byline determine the citation tags. Distinct abstract titles and bylines are displayed separately.
+- Kept the original PDF links and exported a searchable PDF next to each poster page. The gallery and detail pages remain visible without JavaScript.
 
 ### 2026-08-08
 
@@ -48,7 +53,8 @@ The site is designed to be statically exported and easy to maintain through cont
 
 - Responsive profile page with biography, research interests, contact details, institutional information, and links to Google Scholar, ORCID, GitHub, and LinkedIn.
 - Publications sourced from BibTeX, including a selected-publications view on the home page and a complete publications page.
-- Markdown-driven CV and posters pages.
+- Markdown-driven CV and a poster gallery defined in `content/posters.toml`. Each item has a permanent `/posters/<slug>/` URL. Optional abstract files and smaller web PDFs live in `content/posters/`. Original poster images and PDFs remain in `public/posters/`.
+- To add a poster, add its TOML entry and assets, then list the page in `public/site_map.xml`. Use a web PDF when the original exceeds 5 MB.
 - Reusable TOML-configured text, publication, and card page types.
 - Page metadata, favicon, footer update date, and static route generation.
 

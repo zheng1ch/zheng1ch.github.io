@@ -1,5 +1,6 @@
 'use client';
 
+import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useThemeStore, resolveTheme } from '@/lib/stores/themeStore';
 
@@ -9,6 +10,7 @@ type MediaQueryListWithDeprecated = MediaQueryList & {
 };
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
   const { theme } = useThemeStore();
   const [mounted, setMounted] = useState(false);
 
@@ -55,8 +57,8 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     };
   }, [theme, mounted]);
 
-  // Prevent flash of unstyled content
-  if (!mounted) {
+  // Keep the static poster index and abstracts readable without JavaScript.
+  if (!mounted && pathname !== '/posters' && !pathname.startsWith('/posters/')) {
     return <div style={{ visibility: 'hidden' }}>{children}</div>;
   }
 

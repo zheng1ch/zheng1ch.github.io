@@ -4,6 +4,7 @@ import { getConfig } from '@/lib/config';
 import { parseBibTeX } from '@/lib/bibtexParser';
 import PublicationsList from '@/components/publications/PublicationsList';
 import TextPage from '@/components/pages/TextPage';
+import PosterList from '@/components/pages/PosterList';
 import CardPage from '@/components/pages/CardPage';
 import {
     BasePageConfig,
@@ -56,6 +57,7 @@ export default async function DynamicPage({ params }: { params: Promise<{ slug: 
             {pageConfig.type === 'text' && (
                 <TextPageWrapper config={pageConfig as TextPageConfig} />
             )}
+            {pageConfig.type === 'posters' && <PosterList />}
             {pageConfig.type === 'card' && (
                 <CardPage config={pageConfig as CardPageConfig} />
             )}

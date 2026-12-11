@@ -7,6 +7,7 @@ import SelectedPublications from '@/components/home/SelectedPublications';
 import News, { NewsItem } from '@/components/home/News';
 import PublicationsList from '@/components/publications/PublicationsList';
 import TextPage from '@/components/pages/TextPage';
+import PosterList from '@/components/pages/PosterList';
 import CardPage from '@/components/pages/CardPage';
 
 import { Publication } from '@/types/publication';
@@ -29,6 +30,7 @@ type PageData =
   | { type: 'about', id: string, sections: SectionConfig[] }
   | { type: 'publication', id: string, config: PublicationPageConfig, publications: Publication[] }
   | { type: 'text', id: string, config: TextPageConfig, content: string }
+  | { type: 'posters', id: string }
   | { type: 'card', id: string, config: CardPageConfig };
 
 export default function Home() {
@@ -107,6 +109,8 @@ export default function Home() {
             config: textConfig,
             content: getMarkdownContent(textConfig.source)
           } as PageData;
+        } else if (pageConfig.type === 'posters') {
+          return { type: 'posters', id: item.target };
         } else if (pageConfig.type === 'card') {
           return {
             type: 'card',
@@ -191,6 +195,7 @@ export default function Home() {
                   embedded={true}
                 />
               )}
+              {page.type === 'posters' && <PosterList embedded />}
               {page.type === 'card' && (
                 <CardPage
                   config={page.config}
