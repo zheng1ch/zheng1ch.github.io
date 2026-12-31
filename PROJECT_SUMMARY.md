@@ -2,11 +2,15 @@
 
 > This is the authoritative project-level source of truth for Yicheng Zheng's personal academic website. It captures the product direction, architecture, design philosophy, current capabilities, roadmap, and deliberate exclusions. Update it in the same change whenever any of those areas change.
 
-Last reviewed: December 11, 2026
+Last reviewed: December 30, 2026
 
 ## Recent Changes
 
 Newest first. This is a short handoff log, not a replacement for Git history.
+
+### 2026-12-30
+
+- Added Chiricahua and Ocmulgee Mounds to the national park checklist, retaining existing visit records and personal photos. The checklist intro and map progress now use the same park data.
 
 ### 2026-12-11
 
@@ -69,7 +73,7 @@ The site is designed to be statically exported and easy to maintain through cont
 
 - A card-based playground index that keeps personal experiments distinct from the academic core.
 - **Flights record:** parses a local Flighty CSV into an interactive Google Map with route and airport search, year filtering, map styles, distance-unit switching, summary statistics, rankings, and time-based charts.
-- **National Park Checklist:** maps all 63 U.S. national parks, tracks visited and unvisited parks, supports filtering and sorting, and connects visited parks to personal photo galleries.
+- **National Park Checklist:** maps all 65 U.S. national parks, tracks visited and unvisited parks, supports filtering and sorting, and connects visited parks to personal photo galleries.
 - **Mood tracking 2025:** a long-form, Markdown-based personal-data story with its own playground presentation.
 - Additional experiments such as the visitors map remain accessible only when explicitly linked and are not part of primary navigation.
 
