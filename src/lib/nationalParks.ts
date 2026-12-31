@@ -4,7 +4,7 @@ export interface NationalPark {
   state: string;
   lat: number;
   lng: number;
-  image: string;
+  image?: string;
   visited?: string;
   photos?: string[];
   offset?: [number, number];
@@ -25,6 +25,7 @@ const PARKS: NationalPark[] = [
   {id:'care',name:'Capitol Reef',state:'Utah',lat:38.2,lng:-111.17,offset:[-.2,-1.5],image:img('1/1f/Capitol_Reef_National_Park.jpg/250px-Capitol_Reef_National_Park.jpg')},
   {id:'cave',name:'Carlsbad Caverns',state:'New Mexico',lat:32.17,lng:-104.44,offset:[.8,.4],image:img('d/dd/Carlsbad_Interior_Formations.jpg/250px-Carlsbad_Interior_Formations.jpg')},
   {id:'chis',name:'Channel Islands',state:'California',lat:34.01,lng:-119.42,offset:[-1.1,1],image:img('4/42/Channel_Islands_National_Park_by_Sentinel-2.jpg/250px-Channel_Islands_National_Park_by_Sentinel-2.jpg')},
+  {id:'chir',name:'Chiricahua',state:'Arizona',lat:32.005607,lng:-109.356206},
   {id:'cong',name:'Congaree',state:'South Carolina',lat:33.79,lng:-80.78,image:img('4/4f/A548%2C_Congaree_National_Park%2C_South_Carolina%2C_USA%2C_2012.jpg/250px-A548%2C_Congaree_National_Park%2C_South_Carolina%2C_USA%2C_2012.jpg')},
   {id:'crla',name:'Crater Lake',state:'Oregon',lat:42.94,lng:-122.1,image:img('8/8d/Above_Crater_Lake_%28cropped%29.jpg/250px-Above_Crater_Lake_%28cropped%29.jpg')},
   {id:'cuva',name:'Cuyahoga Valley',state:'Ohio',lat:41.24,lng:-81.55,image:img('a/a4/Cuyahoga_Valley_National_Park_20.jpg/250px-Cuyahoga_Valley_National_Park_20.jpg')},
@@ -67,6 +68,7 @@ const PARKS: NationalPark[] = [
     '/parks/north-cascades/gallery/05-mountain-road.webp',
     '/parks/north-cascades/gallery/06-lake-stumps.webp',
   ],offset:[1.3,-.7],image:img('8/80/Cascade_Pass_and_Pelton_Basin.jpg/250px-Cascade_Pass_and_Pelton_Basin.jpg')},
+  {id:'ocmu',name:'Ocmulgee Mounds',state:'Georgia',lat:32.838166,lng:-83.602249},
   {id:'olym',name:'Olympic',state:'Washington',lat:47.8,lng:-123.6,visited:'2026-07-18',offset:[-1,0],image:img('a/a8/Cedar_Creek_Abbey_Island_Ruby_Beach.jpg/250px-Cedar_Creek_Abbey_Island_Ruby_Beach.jpg')},
   {id:'pefo',name:'Petrified Forest',state:'Arizona',lat:35.07,lng:-109.78,offset:[1,.7],image:img('5/51/Jasper_Forest_at_Petrified_Forest_NP_in_AZ_12.jpg/250px-Jasper_Forest_at_Petrified_Forest_NP_in_AZ_12.jpg')},
   {id:'pinn',name:'Pinnacles',state:'California',lat:36.48,lng:-121.16,offset:[-1,.5],image:img('4/44/Rock_formations_at_Pinnacles_National_Park.jpg/250px-Rock_formations_at_Pinnacles_National_Park.jpg')},

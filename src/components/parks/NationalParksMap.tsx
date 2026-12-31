@@ -24,7 +24,7 @@ const STATE_ABBREVIATIONS: Record<string, string> = {
   'Indiana':'IN','Michigan':'MI','California':'CA','Kentucky':'KY','American Samoa':'AS',
   'West Virginia':'WV','Ohio':'OH','Virginia':'VA','North Dakota':'ND','U.S. Virgin Islands':'VI',
   'Minnesota':'MN','New Mexico':'NM','Wyoming / Montana / Idaho':'WY/MT/ID','Oregon':'OR','Washington':'WA',
-  'South Carolina':'SC',
+  'South Carolina':'SC','Georgia':'GA',
 };
 
 const MAP_WIDTH = 960;
